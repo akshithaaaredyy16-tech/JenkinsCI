@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>DevOps Registration</title>
+
+<style>
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+form {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    margin: auto;
+}
+
+input {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>DevOps Event Registration</h2>
+
+<form onsubmit="registerEvent(event)">
+
+Name:
+<input type="text" placeholder="Enter Name">
+<br><br>
+
+Email:
+<input type="email" placeholder="Enter Email">
+<br><br>
+
+Phone:
+<input type="text" placeholder="Enter Phone">
+<br><br>
+
+College:
+<input type="text" placeholder="Enter College">
+<br><br>
+
+Event:
+<select>
+<option>DevOps Workshop</option>
+<option>Docker Workshop</option>
+<option>Cloud Computing</option>
+</select>
+<br><br>
+
+<button type="submit">Register</button>
+
+</form>
+
+<script>
+function registerEvent(event) {
+    event.preventDefault();
+    alert("Registration Successful!");
+}
+</script>
+
+</body>
+</html>
